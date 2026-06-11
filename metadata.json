@@ -1,0 +1,6 @@
+{
+  "name": "Our Project",
+  "description": "Premium multi-destination tour booking application with dynamic live calculations, Gemini-curated passenger advice, printable verification sheets, and simulated SMTP communications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

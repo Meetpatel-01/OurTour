@@ -1,0 +1,58 @@
+[
+  {
+    "id": "book-1781102539781",
+    "tourId": "dynamic-iconic-sydney-opera---blue-mountains-odyssey",
+    "tourTitle": "Iconic Sydney Opera & Blue Mountains Odyssey",
+    "tourTagline": "Highly-recommended activity experience in Australia",
+    "tourCode": "TGA-AU-926",
+    "mainImage": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=80",
+    "bookingRef": "TGA-2026-5313",
+    "pricePerPerson": 531,
+    "startDate": "2026-06-20",
+    "endDate": "2026-06-20",
+    "adultsCount": 2,
+    "childrenCount": 0,
+    "roomType": "Twin sharing",
+    "guideRequired": false,
+    "specialRequests": "Meet",
+    "traveler": {
+      "firstName": "patel",
+      "lastName": "shaileshbhai",
+      "email": "pmeet5037@gmail.com",
+      "phone": "09537537728",
+      "nationality": "IND`",
+      "passportNumber": "Z1234567`",
+      "gender": "Male",
+      "age": 23
+    },
+    "totalCost": 1062,
+    "baseCost": 1062,
+    "guideCost": 0,
+    "durationDays": 1,
+    "status": "Confirmed",
+    "createdAt": "2026-06-10T14:42:19.781Z",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Full Session: Iconic Sydney Opera & Blue Mountains Odyssey",
+        "description": "Present your customized PDF confirmation voucher on your phone to the staff at the entrance. Enter the complex, listen to the warm onboarding instructions from our representative, and spend an unforgettable day tracking local gems.",
+        "meals": [
+          "L"
+        ],
+        "location": "Kuala Lumpur"
+      }
+    ],
+    "whatsIncluded": [
+      "Guaranteed instant QR-code entry pass on your phone",
+      "Professional english-speaking activity host and security briefing",
+      "Full health and safety gear coverage & guidelines packet",
+      "Simulated dynamic confirmation invoice and PDF flyer"
+    ],
+    "citiesCovered": [
+      "Kuala Lumpur"
+    ],
+    "destinationCountry": "Australia",
+    "aiFlyerDescription": "Welcome to the vacation of a lifetime! Get ready to explore the stunning wonders of Australia. From high cultural experiences in cities like Kuala Lumpur to boutique stays and local culinary treats, your upcoming tour is crafted to deliver unmatched stories. Pack your spirit of adventure!",
+    "aiTravelerTips": "1. Ensure your passport has at least 6 months validity from entry. \n2. Bring a lightweight raincoat for local showers. \n3. Stay hydrated during city walking tours."
+  }
+]
